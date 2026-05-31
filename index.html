@@ -1,11 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculadora Web</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Jersey+10&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <div class="container">
     
+    <div class="app-wrapper">
+      
+      <div class="calculator">
+        <div class="display" id="display">0</div>
+        
+        <div class="keypad">
+          <button class="btn clear">c</button>
+          <button class="btn erase">e</button> 
+          <button class="btn operator">/</button>           
+          <button class="btn operator">x</button>
+
+          <button class="btn number">7</button>
+          <button class="btn number">8</button>
+          <button class="btn number">9</button>
+          <button class="btn operator">-</button>
+          
+          <button class="btn number">4</button>
+          <button class="btn number">5</button>
+          <button class="btn number">6</button>
+          <button class="btn operator">+</button>
+          
+          <button class="btn number">1</button>
+          <button class="btn number">2</button>
+          <button class="btn number">3</button>
+          <button class="btn equal">=</button> <button class="btn number zero">0</button> <button class="btn number">.</button>
+        </div>
+      </div>
+
+      <div class="history-panel">
+        <h2>Historial</h2>
+        <ul id="history-list">
+          </ul>
+        <button id="clear-history">Borrar Historial</button>
+      </div>
+
+    </div>
+    </div>
+
+  <script src="main.js"></script>
 </body>
 </html>

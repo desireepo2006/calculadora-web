@@ -1,0 +1,107 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Jersey 10', cursive; /* fuente de google fonts tipo pixel art */
+}
+
+/* Fondo que me gusto de la pagina uviverse */
+.container {
+  width: 100vw;
+  height: 100vh;
+  --color: rgba(114, 114, 114, 0.3);
+  background-color: #191a1a;
+  background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
+      linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
+  background-size: 55px 55px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.calculator {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 0px 0px #000; /* SOmbra del diseño */
+  border: 2px solid #000;
+  width: 300px;
+}
+
+.display {
+  background-color: #a9a9a9;
+  border: 2px solid #000;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: right;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Ajustes especiales para los botones grandes del diseño */
+.btn {
+  padding: 15px;
+  font-size: 30px;
+  border: 2px solid #000;
+  border-radius: 5px;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px 0px #000;
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px 0px #000;
+}
+
+.equal {
+  grid-row: span 2; /* Para que el igual sea alto */
+}
+
+.zero {
+  grid-column: span 2; /* Para que el cero sea ancho */
+}
+
+.history-panel {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #000;
+  box-shadow: 10px 10px 0px 0px #000;
+  width: 250px;
+  height: 100%;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+#history-list {
+  list-style: none;
+  flex-grow: 1;
+  margin-top: 15px;
+  overflow-y: auto;
+}
+
+#clear-history {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ffb6c1; 
+  border: 2px solid #000;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+}
