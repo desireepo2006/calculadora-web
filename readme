@@ -1,0 +1,21 @@
+# Calculadora WEB 
+
+ Bienvenidos a mi repositorio. Esta es mi Tarea 2 de programación web: una calculadora con un diseño tipo pixel art que armé desde cero en Figma y luego le di vida. 
+
+## De qué va esta tarea 
+Es una calculadora totalmente funcional que hace todas las operaciones básicas.  Guarda todo el historial de los cálculos usando el localStorage del navegador, así que no se borra nada a menos que se decida darle al botón "Borrar historial" para vaciarlo.
+
+## Tecnologías que usé 
+Para mantener esto lo más puro posible y cumplir con la asignación, solo utilicé:
+* HTML5: Para la estructura base.
+* CSS3: Para dejarla lindo, con el background sacado de Uviverse y las sombras que armé en el diseño.
+* JavaScript (ES5): Toda la lógica de los cálculos, usando puro var y function() para cumplir las reglas al pie de la letra.
+
+## Características Principales
+* Operaciones de suma, resta, multiplicación y división.
+* Botón "c" para limpiar toda la pantalla y botón "e" para eliminar un número únicamente de la operación que se esté realizando.
+* Panel de historial de cálculos que persiste aunque recargues la página.
+* Tipografía conectada directo desde Google Fonts para mantener el diseño original.
+
+---
+Desarrollado por: Desiree Encarnacion
